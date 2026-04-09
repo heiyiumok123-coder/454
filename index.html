@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>聯機貪吃蛇</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>聯機貪吃蛇</h1>
+      <p id="status">連線中...</p>
+      <p class="tip">方向鍵 / WASD 控制方向</p>
+      <canvas id="game" width="640" height="480"></canvas>
+      <div id="board"></div>
+    </main>
+
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
